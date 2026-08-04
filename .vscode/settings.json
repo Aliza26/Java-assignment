@@ -1,0 +1,3 @@
+{
+    "java.testMethod": ["mvn", "test", "-Dtest=${class}#${method}"]
+}
